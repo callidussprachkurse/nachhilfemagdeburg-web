@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://callidus-magdeburg.de/sitemap.xml
